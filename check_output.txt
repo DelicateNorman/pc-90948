@@ -1,0 +1,9 @@
+Word types, single edits, pair edits: 1155 35522 287286
+Planar paths, ordered pairs, equal-length-in-columns pairs: 363 131769 66429
+A'(0), B, ratio: 39/23 6201/4232 184/159
+Passed. Four false variants rejected.
+Bridge checks: 125
+Unclosed final excursions: 227
+Incoming height and interval tests: 410
+Triple-contact B: 6201/4232
+A(s)/(s B) at 1e-25: 1.157232704402515723270440148
